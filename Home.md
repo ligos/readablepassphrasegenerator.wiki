@@ -1,3 +1,10 @@
+** Migration In Progress from Codeplex **
+
+The Wiki is being migrated from Codeplex. It's not quite working just yet.
+
+
+# Readable Passphrase Generator #
+
 The Readable Passphrase Generator generates passphrases which are (mostly) grammatically correct but nonsensical. These are easy to remember (for humans) but difficult to guess (for humans and computers). 
 
 Developed in C# with a KeePass plugin, console app and public API.
@@ -29,19 +36,7 @@ If you like the Readable Passphrase Generator you can donate to support developm
 	* Added another numeric "[mutators](Complying-with-Complexity-Rules-(Mutators))" which adds numbers at the end of the passphrase.
 	* Fixed mutators so they work correctly when no spaces in a passphrase (eg: when making a WiFi passphrase)
 	* 13,580 words in the default dictionary (~400 more than previous release).
-* Version 0.13.0
-	* Added "[mutators](Complying-with-Complexity-Rules-(Mutators))" which add uppercase and numbers to passphrases (to help complying with upper, lower, number complexity rules).
-	* Additional API methods which help consuming the generator from 3rd party c# projects.
-	* 13,160 words in the default dictionary (~600 more than previous release).
-* Version 0.12.0
-	* Expanded the _Random_ phrase strength to 4 in total.
-		* _Random_ doesn't generate quite as many insanely long phrases.
-		* _RandomShort_, _RandomLong_ and _RandomForever_ are new options.
-	* Allow adjectives to stand in for nouns (eg: {{ the blind one throws a duckbill }})
-	* Add numbers as part of phrases (eg: {{ 293 rats eat the cheese }})
-	* Hooking into KeePass's update checks, so you'll be notified sooner of a new version.
-	* Fixed misspelling 'speech' across the whole application (hey! at least I was consistently wrong).
-	* 12,536 words in the default dictionary (~1900 more than previous release, many are the numbers 1..999).
+
 ## Why use it?
 
 Because you can make passphrases which are as strong as traditional "strong" passwords (8 letters long, upper, lower, numbers, etc) which you can memorise in 5 minutes instead of 5 days. (And its fun to read the phrases it generates!)
