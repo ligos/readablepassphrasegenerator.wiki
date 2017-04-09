@@ -1,10 +1,12 @@
+# How To Use The Console app
+
 The console app exposes most functionality of the generator. Here are a few basic usages.
 
 ## Output
 
 First off, lets just run it and look at the output:
 
-{{
+```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe
 
 Readable Passphrase Generator 0.13
@@ -27,20 +29,26 @@ tortoises are elapsing as far as that LED
 a sage has eluded the cocoa iguana but not the tasty helmets
 
 Generated 10 phrase(s) in 144.59ms.
-}}
+```
+
 Result: 10 phrases you can choose between, and a whole lot of other stats. 
 
 The two notable items is the dictionary size (~13,100 in this case), and the number of combinations (several billion billion). This is based on the template behind the phrase strength _'Random'_ (see [What Passphrase Should I Use](What-Passphrase-Should-I-Use) for the details), the generator counts up all the different combinations possible. 
 
-(Versions of the generator earlier than 0.10.0 used the _'Normal'_ phrase strength. _'Random'_ selects between all the different phrase strengths, so you can choose yourself based on phrase length).
+(Versions of the generator earlier than 0.10.0 used the _'Normal'_ phrase strength. 
+_'Random'_ selects between all the different phrase strengths, so you can choose yourself based on phrase length).
 
-Because the generator knows the pools of words its working from and different ways that can be put together, it can count how many total combinations there are. This gives a more accurate estimate of phrase strength than many other measures of password strength. It's presented as a weighted average and a min / max range (previous versions used to only show the maximum number). See [Combination Counting](Combination-Counting) for details about these three numbers.
+Because the generator knows the pools of words its working from and different ways that can be put together, it can count how many total combinations there are. 
+This gives a more accurate estimate of phrase strength than many other measures of password strength. 
+It's presented as a weighted average and a min / max range (previous versions used to only show the maximum number). 
+See [Combination Counting](Combination-Counting) for details about these three numbers.
 
 
 ## Usage
 
 Now lets ask for help:
-{{
+
+```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe --help
 Usage: PassphraseGenerator.exe [options](options)
   -c --count nnn        Generates nnn phrases (default: 10)
@@ -69,19 +77,24 @@ Usage: PassphraseGenerator.exe [options](options)
 
   -q --quiet            Does not display any status messages (default: show)
   -h --help             Displays this message
-See http://readablepassphrase.codeplex.com/ for more information
-}}
+See https://bitbucket.org/ligos/readablepassphrasegenerator for more information
+```
+
 I'll illustrate most of these in a moment, but a few things I won't go into detail about:
-* {{ --dict }} - can accept a custom dictionary as an uncompressed xml file or as a [gzipped](http://www.gzip.org/) (not zipped) xml file.
-* {{ --phrase }} - Loads a file defining your own [custom phrase](Custom-Phrase-Description).
-* {{ --space }} - Turns _a tweet will can a blip_ into _atweetwillcanablip_
-* {{ --loaderdll }}, {{ --loadertype }} and {{ --loaderargs }} - uses an arbitrary .NET assembly and type with arguments to load a dictionary. You can use this to load your dictionary from a database, a web service or anywhere you care to program.
+
+* `--dict` - can accept a custom dictionary as an uncompressed xml file or as a [gzipped](http://www.gzip.org/) (not zipped) xml file.
+* `--phrase` - Loads a file defining your own [custom phrase](Custom-Phrase-Description).
+* `--space` - Turns _a tweet will can a blip_ into _atweetwillcanablip_
+* `--loaderdll`, `--loadertype` and `--loaderargs` - uses an arbitrary .NET assembly and type with arguments to load a dictionary. You can use this to load your dictionary from a database, a web service or anywhere you care to program.
 
 ## 20 Strong Phrases
 
-The _Random_ phrase strength selects between the very short (as few as 2 words) and the very long (up to 20 words). But perhaps you want something more specific? Well, you can choose your phrase strength at will. And how many phrases are generated.
+The _Random_ phrase strength selects between the very short (as few as 2 words) and the very long (up to 20 words). 
+But perhaps you want something more specific? 
+Well, you can choose your phrase strength at will. 
+And how many phrases are generated.
 
-{{
+```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe -c 20 -s strong
 
 Readable Passphrase Generator 0.13
@@ -99,14 +112,21 @@ the vehicular thing was chartering its trek
 their tuneless one furrows an excluded scandal
 
 Generated 20 phrase(s) in 140.59ms.
-}}
-Yay! Now we have 20 phases to choose from. They're also based on the _Strong_ phrase template: note the decrease in average combinations but the narrowing of the min / max range.
+```
+
+Yay! Now we have 20 phases to choose from. 
+They're also based on the _Strong_ phrase template: 
+note the decrease in average combinations but the narrowing of the min / max range.
 
 ## Strong vs StrongEqual vs StrongRequired vs StrongAnd
 
-A more recent feature are _"equal"_, _"required"_ and _"and"_ versions of each strength. _Equal_ and _required_ are for password purists which prefer randomness over a nice sounding phrase. _And_ adds another noun at the end of the phrase. And you can combine them if you like: _StrongRequiredAnd_. You can get the detail behind them from [What Passphrase Should I Use](What-Passphrase-Should-I-Use).
+A more recent feature are _"equal"_, _"required"_ and _"and"_ versions of each strength. 
+_Equal_ and _required_ are for password purists which prefer randomness over a nice sounding phrase.
+ _And_ adds another noun at the end of the phrase. 
+ And you can combine them if you like: _StrongRequiredAnd_. 
+ You can get the detail behind them from [What Passphrase Should I Use](What-Passphrase-Should-I-Use).
 
-{{
+```
 Readable Passphrase Generator 0.13
 Generating 10 phrase(s) of strength 'StrongEqual'...
 Must be between 1 and 999 characters.
@@ -127,9 +147,9 @@ when does that simple one penetrate given an incorrect bramble
 will Goff work my clanking scoop
 
 Generated 10 phrase(s) in 126.79ms.
-}}
+```
 
-{{
+```
 Readable Passphrase Generator 0.13
 Generating 10 phrase(s) of strength 'StrongRequired'...
 Must be between 1 and 999 characters.
@@ -150,9 +170,9 @@ should the Rhineland clothe across from that outdoor scone
 why does Jason work towards a lesbian lanyard
 
 Generated 10 phrase(s) in 130.35ms.
-}}
+```
 
-{{
+```
 Readable Passphrase Generator 0.13
 Generating 10 phrase(s) of strength 'StrongAnd'...
 Must be between 1 and 999 characters.
@@ -173,13 +193,15 @@ the plea allotted its dance and their hewer
 Alcoa will see far from a slat and that walkout
 
 Generated 10 phrase(s) in 149.61ms.
-}}
+```
 
 ## Size Matters
 
-It's very unfortunate that many websites and apps limit the minimum or maximum length of your passwords. A particular place where this bit me once was my WiFi password (which can be a maximum of 63 characters). The {{ --min }} and {{ --max }} options allow you to specify upper and / or lower bounds for passphrase length:
+It's very unfortunate that many websites and apps limit the minimum or maximum length of your passwords.
+A particular place where this bit me once was my WiFi password (which can be a maximum of 63 characters). 
+The `--min` and `--max` options allow you to specify upper and / or lower bounds for passphrase length:
 
-{{
+```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe -c 10 -s strong --min 30 --max 30
 
 Readable Passphrase Generator 0.13
@@ -202,12 +224,16 @@ an orchard gazettes the tomboy
 a purchase enslaves a prologue
 
 Generated 10 phrase(s) in 218.24ms.
-}}
+```
 
 ## Pesky Password Requirements
-Many workplaces, apps and websites also have some rules or requirements which must be met for your password. Usually, it's something like "must have at least one upper case, one lower case and one number". Starting in version 0.13, you can use "mutators" to ensure your passphrase has upper case letters and numbers in it. Simply use the {{ -m }} option to add two upper case letters and two numbers. Or use the options starting with {{ --mut }} for full control.
+Many workplaces, apps and websites also have some rules or requirements which must be met for your password. 
+Usually, it's something like "must have at least one upper case, one lower case and one number". 
+Starting in version 0.13, you can use "mutators" to ensure your passphrase has upper case letters and numbers in it. 
+Simply use the `-m` option to add two upper case letters and two numbers. 
+Or use the options starting with `--mut` for full control.
 
-{{
+```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe -m
 
 Readable Passphrase Generator 0.13
@@ -223,9 +249,9 @@ an Armhole0 Will ignite their savant1
 ....
 this Fortress might Observe ulterior ligaments and an3 antigen3
 the1 Igloo might christen around the7 headstone after the Interlude
-}}
+```
 
-{{
+```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe --mutUpper anywhere --mutUpperCount 999 mutNumeric startorendofword --mutNumericCount 3
 
 Readable Passphrase Generator 0.13
@@ -241,14 +267,14 @@ THE DOUBTER SEGMENTS AN1 ADDITIVE AFTER5 THE GRAVY8
 ...
 THE COCHLEA6 RANTED6 THEIR 1 BAKERY WILL DENIGRATE A FOWL1
 A MUSHROOM IS 8DISBURSING 5OMINOUSLY EXCEPT8 FOR YOUR AIRPORT OR THE HOG
-}}
+```
 
 
 ## Being Quiet
 
 Finally, lets get rid of all the noise:
 
-{{
+```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe -c 100 -s strong -q
 a renowned one will readjust the drink
 a piker will rehearse a pot
@@ -258,5 +284,7 @@ a communist recharged the depleted zit
 a faculty relented beside the turret
 the archdukes testifies past the deciduous oat
 how does the defector lift their lifeboat
-}}
-The {{ -q }} option will only show the resulting passphrases. If you want to use the console app and standard output to get your passphrases (perhaps to pipe into some other program), this is they way to go.
+```
+
+The `-q` option will only show the resulting passphrases. 
+If you want to use the console app and standard output to get your passphrases (perhaps to pipe into some other program), this is they way to go.
