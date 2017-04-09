@@ -1,18 +1,20 @@
+# KeePass Plugin - Details
+
 The KeePass plugin is usable out of the box. Just select the _readable passphase generator_ as your custom algorithm.
 
-![](KeePass Plugin Details_KeePass_Generate_Circled.png)
+![](KeePass_Plugin_Details_KeePass_Generate_Circled.png)
 
 Then generate some phrases on the _Preview_ tab and choose one from KeePass's list.
 
-![](KeePass Plugin Details_KeePass_Preview_Circled.png)
+![](KeePass_Plugin_Details_KeePass_Preview_Circled.png)
 
 ## Customisation and Advanced Settings
 
 You can access some advanced options to customise your passphrase.
 
-![](KeePass Plugin Details_KeePass_Generate_OptionsCircled.png)
+![](KeePass_Plugin_Details_KeePass_Generate_OptionsCircled.png)
 
-![](KeePass Plugin Details_KeePass_Custom_Options.png)
+![](KeePass_Plugin_Details_KeePass_Custom_Options.png)
 
 Most of these options are self-explanatory. Although a few deserve special mention:
 * The [Mutators](Complying-with-Complexity-Rules-(Mutators)) section allows you to change letters to upper case and add numbers to your passphrase. Which helps comply with password strength requirements.
