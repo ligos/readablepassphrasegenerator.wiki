@@ -105,11 +105,11 @@ Another way to count combinations is to generate some statistics.
 There's code in the test application to generate histograms as CSV files of how long each passphrase is. 
 I've included all the Random strengths here as a reference (based on the 0.12.0 version).
 
-![Graph Of Just Random (default)](img/Combination Counting_Passphrase_length_Random.png)
+![Graph Of Just Random (default)](img/Combination_Counting_Passphrase_length_Random.png)
 
-![Graph Of All Randoms](img/Combination Counting_Passphrase_length_AllRandoms.png)
+![Graph Of All Randoms](img/Combination_Counting_Passphrase_length_AllRandoms.png)
 
-![Graph Of Short Long and Forever](img/Combination Counting_Passphrase_length_ShortLongForever.png)
+![Graph Of Short Long and Forever](img/Combination_Counting_Passphrase_length_ShortLongForever.png)
 
 
 ## List of All Phrase Strengths
