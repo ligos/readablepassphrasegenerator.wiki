@@ -47,4 +47,4 @@ But if you'd prefer the old behaviour, you can use a _custom mutator_ like so:
 * Upper case style: _StartOfWord_ - count `2`
 * Numeric style: _EndOfWord_ - count `2`
 
-![KeePass Configuration v0.13 Standard Mutators](img/Complying_with_Complexity_Rules_Mutators_OldStandardMutators.png)
+![KeePass Configuration v0.13 Standard Mutators](img/Complying_with_Complexity_Rules_OldStandardMutators.png)
