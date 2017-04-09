@@ -44,7 +44,7 @@ In version 0.13, the _standard mutators_ option capitalised the first letter of 
 That was changed in 0.14 to capitalise a whole word (because it's easier to remember one word to capitalise than two letters). 
 But if you'd prefer the old behaviour, you can use a _custom mutator_ like so:
 
-* Upper case style: _StartOfWord_ - count {{2}}
-* Numeric style: _EndOfWord_ - count {{2}}
+* Upper case style: _StartOfWord_ - count `2`
+* Numeric style: _EndOfWord_ - count `2`
 
-![KeePass Configuration - v0.13 Standard Mutators](img/Complying_with_Complexity_Rules_Mutators_OldStandardMutators.png)
+![KeePass Configuration v0.13 Standard Mutators](img/Complying_with_Complexity_Rules_Mutators_OldStandardMutators.png)
