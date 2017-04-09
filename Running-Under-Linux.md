@@ -12,12 +12,13 @@ And I see no reason why a Mono developer couldn't reference the assembly can cal
 ## How-to
 
 * Install the full mono developer toolkit
-** `sudo apt-get install mono-complete`
-** The Mono runtime is installed by default, but you need all the developer components to use KeePass plgx plugins
+  * `sudo apt-get install mono-complete`
+  * The Mono runtime is installed by default, but you need all the developer components to use KeePass plgx plugins
  
 * Copy the plugin to your KeePass folder as root (or you will get write permissions errors)
-** `sudo cp /home/username/downloads/ReadablePassphrase.plgx /usr/lib/keepass2`
-* Or, make sure you run a root-permission file manager when copying, eg: `gksudo nautilus`
+  * `sudo cp /home/username/downloads/ReadablePassphrase.plgx /usr/lib/keepass2`
+
+* **OR**, make sure you run a root-permission file manager when copying, eg: `gksudo nautilus`
 
 Thanks to Phil for some additional pointers here.
 
@@ -65,7 +66,7 @@ And if it looks like the one above, you can fix it by installing all of Mono lik
 sudo apt-get install mono-complete
 ```
 
-Of course, if you have a different error, go file a bug report.
+Of course, if you have a different error, [go file a bug report](https://bitbucket.org/ligos/readablepassphrasegenerator/issues?status=new&status=open).
 
 I'm sure you don't actually need all of Mono to make the plugin work correctly. 
 But I can't untangle the long list of sub-packages which combine to make Mono (well, actually I just don't have the time), and I know installing everything works. 
