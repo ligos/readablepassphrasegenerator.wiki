@@ -105,11 +105,11 @@ Another way to count combinations is to generate some statistics.
 There's code in the test application to generate histograms as CSV files of how long each passphrase is. 
 I've included all the Random strengths here as a reference (based on the 0.12.0 version).
 
-![Graph Of Just Random (default)](Combination Counting_Passphrase_length_Random.png)
+![Graph Of Just Random (default)](img/Combination Counting_Passphrase_length_Random.png)
 
-![Graph Of All Randoms](Combination Counting_Passphrase_length_AllRandoms.png)
+![Graph Of All Randoms](img/Combination Counting_Passphrase_length_AllRandoms.png)
 
-![Graph Of Short Long and Forever](Combination Counting_Passphrase_length_ShortLongForever.png)
+![Graph Of Short Long and Forever](img/Combination Counting_Passphrase_length_ShortLongForever.png)
 
 
 ## List of All Phrase Strengths
@@ -151,8 +151,8 @@ I haven't included the weightings for optional components; if you want those you
 * **StrongRequired**: `<noun> <verb> <preposition> <adjective> <noun>`
 * **StrongRequiredAnd**: `<noun> <verb> <preposition> <adjective> <noun> and <noun>`
 * **StrongRequiredSpeech**: `<noun> <speech verb> <noun> <verb> <preposition> <adjective> <noun>`
-* **InsaneAnd**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun> and <noun>'
-* **InsaneSpeech**: `<noun> <speech verb> <noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>'
+* **InsaneAnd**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun> and <noun>`
+* **InsaneSpeech**: `<noun> <speech verb> <noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>`
 * **InsaneEqual**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>`
 * **InsaneEqualAnd**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>  and <noun>`
 * **InsaneEqualSpeech**: `<noun> <speech verb> <noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>`
