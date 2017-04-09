@@ -1,0 +1,42 @@
+# KeePass Plugin - Step By Step Guide
+
+Note: this assumes you have already downloaded and installed [KeePass Password Safe](http://keepass.info/index.html).
+
+## Step By Step Guide
+
+**1. Download the plugin.**
+
+![Download](img/KeePass Plugin Step By Step Guide_Download_Page.png)
+
+**2. Save it in your KeePass program folder.**
+
+OR from KeePass version 2.34, in the **Plugins** folder
+
+![Plugin in KeePass Folder](img/KeePass Plugin Step By Step Guide_PluginInFolder.png)
+
+**3. Open KeePass.** (If KeePass crashes because of the plugin, [whinge and complain](https://bitbucket.org/ligos/readablepassphrasegenerator/issues?status=new&status=open) to me)
+
+![Start KeePass - Windows 10](img/KeePass Plugin Step By Step Guide_Windows10_StartKeePass.png) ![Start KeePass - Windows 7](img/KeePass Plugin Step By Step Guide_Windows7_StartKeePass.png)
+
+**4. Generate a password.**
+
+![Select Generate](img/KeePass Plugin Step By Step Guide_KeePass_GenerateMenu.png)
+
+**5. Select _Readable Password Generator_.**
+
+![Select Readable Password Generator](img/KeePass Plugin Step By Step Guide_KeePass_Generate_Circled.png)
+
+**6. Generate your passphrase**
+
+![Passphrases](img/KeePass Plugin Step By Step Guide_KeePass_Preview.png)
+
+
+**Where to From Here?**
+
+Love readable passphrases? [Generate Readable Passphrases By Default in KeePass](Generate-Readable-Passphrases-By-Default-in-KeePass)
+
+Want more options? [KeePass Plugin Details](KeePass-Plugin-Details)
+
+Need numbers or capitals in your password? [Complying with Complexity Rules (Mutators)](Complying-with-Complexity-Rules-(Mutators))
+
+
