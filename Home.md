@@ -18,7 +18,7 @@ See [MakeMeAPassword](https://makemeapassword.org/generate/ReadablePassphrase) t
 
 If you like the Readable Passphrase Generator you can donate to support development, or just say thanks.
 
-![Donate $5](https://www.paypalobjects.com/en_AU/i/btn/btn_donate_LG.gif)https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7J8NPZ7MEN9N8
+[![Donate $5](https://www.paypalobjects.com/en_AU/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7J8NPZ7MEN9N8)
 
 
 ## Recent Changes
