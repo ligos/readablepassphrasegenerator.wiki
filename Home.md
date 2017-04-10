@@ -55,6 +55,7 @@ If you like the Readable Passphrase Generator you can donate to support developm
 * [Academic Papers on Passphrases](Academic-Papers-on-Passphrases)
 * [Version 0.17 Fix for Non-Random Passphrases](0.17.0-Fix-for-Non-Random-Passphrases)
 * [Donate](Donate)
+* [TODO Contact Murray](Contact) - and replace any refs to making comments to contact me
 
 ## Programmer Documentation
 * [Public API](Public-API)
@@ -62,9 +63,7 @@ If you like the Readable Passphrase Generator you can donate to support developm
 * [Pluggable Dictionary Loader](Pluggable-Dictionary-Loader)
 * [Custom Phrase Description](Custom-Phrase-Description)
 
-## Roadmap / TODO Items
-* Bigger dictionary
-* More complex phrases / Fixing bad grammar
+
 	* Using the correct gender for pronouns
 		* eg: _the chair verbed his noun_ is incorrect, it should be _the chair verbed **its** noun_
 
