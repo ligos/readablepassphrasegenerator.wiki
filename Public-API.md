@@ -122,7 +122,20 @@ The UTF8 version builds the phrase as UTF8 encoded characters in a `List<byte>` 
 This allows you to deterministicly overwrite the resulting characters with zeros when you're finished with it, but the passphrase is still unencrypted. 
 The UTF8 version is used by the KeePass plugin under non-Windows operating systems (such as Linux) as I've observed corruption when using the secure version.
 
-Note that the use of [Mutators](Complying-with-Complexity-Rules-(Mutators)) requires an unencrypted form of `Generate()`.
+Note that the use of [Mutators](Complying-with-Complexity-Rules-(Mutators)) requires the unencrypted `String` form of `Generate()`.
+
+## Mutators
+
+Mutators may be supplied as an optional parameter to the unencrypted `String` form of `Generate()`.
+
+Mutators must implement `IMutator`, which has a single method `Mutate (StringBuilder passphrase, RandomSourceBase random)`.
+Based on the name on the tin "Mutator" and the interface, mutators are expected to change the generated passphrase, not return a new passphrase.
+
+When multiple mutators are applied, each is applied in turn.
+
+Note that mutators assume the space (U+0020) is used to delimit words.
+The `Generate()` method will always use space when mutators is in use, and then replace the space with a custom delimiter.
+
 
 ## My Random is Better Than Yours
 
