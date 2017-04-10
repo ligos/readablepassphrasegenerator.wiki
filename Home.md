@@ -1,8 +1,3 @@
-** Migration In Progress from Codeplex **
-
-The Wiki is being migrated from Codeplex. It's not quite working just yet.
-
-
 # Readable Passphrase Generator #
 
 The Readable Passphrase Generator generates passphrases which are (mostly) grammatically correct but nonsensical.
