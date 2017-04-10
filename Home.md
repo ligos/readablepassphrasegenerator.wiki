@@ -11,11 +11,15 @@ These are easy to remember (for humans) but difficult to guess (for humans and c
 Developed in C# with a KeePass plugin, console app and public API.
 Runs wherever .NET or Mono is available.
 
+--- 
+
 See [MakeMeAPassword](https://makemeapassword.org/generate/ReadablePassphrase) to generate readable passphrases online (without KeePass).
 
 **[Click here for step-by-step instructions to install the KeePass plugin](KeePass-Plugin-Step-By-Step-Guide).**
 
 **[Download KeePass plugin or console app](https://bitbucket.org/ligos/readablepassphrasegenerator/downloads/)**
+
+---
 
 If you like the Readable Passphrase Generator you can donate to support development, or just say thanks.
 
