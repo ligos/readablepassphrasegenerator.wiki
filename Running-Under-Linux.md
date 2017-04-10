@@ -69,7 +69,7 @@ Of course, if you have a different error, [go file a bug report](https://bitbuck
 I'm sure you don't actually need all of Mono to make the plugin work correctly. 
 But I can't untangle the long list of sub-packages which combine to make Mono (well, actually I just don't have the time), and I know installing everything works. 
 So install it all and forget about it. 
-If you do know the exact packages you need to install to make plgx files work, please post a comment (and go tell the KeePass developers too, so they can correct their package dependencies).
+If you do know the exact packages you need to install to make plgx files work, please [Contact Me](Contact) (and go tell the KeePass developers too, so they can correct their package dependencies).
 
 ## But I Don't Use Ubuntu! (or a Debian based distribution)
 
@@ -78,4 +78,4 @@ Sorry, I can't help you.
 If you can figure out how to get you distribution to install Mono, you should be able to download KeePass and run `mono KeePass.exe`. 
 Its all about getting a recent version of Mono on your system.
 
-If you do manage to get Readable Passphrase Generator running under [RedHat](http://www.redhat.com/) or [Slackware](http://slackware.com/) or your [Rasberry Pi](http://www.raspberrypi.org/) or [whatever](http://en.wikipedia.org/wiki/List_of_Linux_distributions), please post a comment so others know.
+If you do manage to get Readable Passphrase Generator running under [RedHat](http://www.redhat.com/) or [Slackware](http://slackware.com/) or your [Rasberry Pi](http://www.raspberrypi.org/) or [whatever](http://en.wikipedia.org/wiki/List_of_Linux_distributions), please [contact me](Contact) to let me know and I'll update this page.
