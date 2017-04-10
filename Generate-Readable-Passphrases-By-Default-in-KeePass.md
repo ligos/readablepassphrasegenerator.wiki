@@ -6,7 +6,7 @@ To generate readable passphrases by default in KeePass, you should overwrite the
 
 * In KeePass, Generate a new Password (Tools menu -> Generate Password)
 * Select _Generate Using Custom Algorithm_, and select the Readable Passphrase Generator
-** Optionally, configure any options for your default passphrase.
+    * Optionally, configure any options for your default passphrase.
 * Click the *Save Profile* button (see screenshot below, as its easy to miss).
 * Select the _(Automatically generated passwords for new entries)_ profile.
 * Cancel out of the Generate Password screen.
