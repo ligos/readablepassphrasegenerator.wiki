@@ -70,9 +70,11 @@ If you like the Readable Passphrase Generator you can donate to support developm
 
 ## License
 
-Readable Passphrase Generator is licensed under the [Apache License](), copyright Murray Grant.
+Readable Passphrase Generator is licensed under the [Apache License](https://www.apache.org/licenses/LICENSE-2.0), copyright Murray Grant.
 
 It may be used freely under the terms of the above license. 
+
+Summary: it may be used in any project (commercial or otherwise) as long as you attribute copyright to me somewhere and indicate its licensed under the Apache License.
 
 
 ## Why use it?
