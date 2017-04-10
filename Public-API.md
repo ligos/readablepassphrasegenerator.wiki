@@ -134,7 +134,7 @@ Based on the name on the tin "Mutator" and the interface, mutators are expected 
 When multiple mutators are applied, each is applied in turn.
 
 Note that mutators assume the space (U+0020) is used to delimit words.
-The `Generate()` method will always use space when mutators is in use, and then replace the space with a custom delimiter.
+The `Generate()` method will always use space when mutators is in use, and then replace the space with a custom delimiter after all mutators are applied.
 
 
 ## My Random is Better Than Yours
