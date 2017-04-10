@@ -44,7 +44,7 @@ Previous versions of readable passphrase forced you to choose between _Normal_, 
 But that's complicated and requires thinking. 
 With the _Random_ phrase strength, it's easier to just generate 10 or 20 phrases and choose one which is long enough. 
 
-Of course, if you have more specific requirements, feel free use a specific phrase strength, vary the min / max restrictions, build your own template, use the [mutators](Complying-with-Complexity-Rules-(Mutators)) or even hook into the [.NET API](Public API) to do something even more funky.
+Of course, if you have more specific requirements, feel free use a specific phrase strength, vary the min / max restrictions, build your own template, use the [mutators](Complying-with-Complexity-Rules-(Mutators)) or even hook into the [.NET API](Public-API) to do something even more funky.
 
 ## I'm a Password Geek, Tell Me Everything!
 
