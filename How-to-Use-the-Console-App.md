@@ -50,11 +50,11 @@ Now lets ask for help:
 
 ```
 AXIOS\C:\Users\Murray> .\PassphraseGenerator.exe --help
-Usage: PassphraseGenerator.exe [options](options)
+Usage: PassphraseGenerator.exe [options]
   -c --count nnn        Generates nnn phrases (default: 10)
   -s --strength xxx     Selects phrase strength (default: Random)
-                xxx =     [normal](strong_insane)[equal](required)[and](speech)
-                          or 'custom' or 'random[short](long_forever)'
+                xxx =     [normal|strong|insane)[equal|required][and|speech]
+                          or 'custom' or 'random[short|long|forever]'
   --min xxx             Specifies a minimum length for phrases (def: 1)
   --max xxx             Specifies a maximum length for phrases (def: 999)
   --spaces true|false   Includes spaces between words (default: True)
@@ -62,10 +62,10 @@ Usage: PassphraseGenerator.exe [options](options)
 
   -m --stdMutators      Adds 2 numbers and 2 capitals to the passphrase
   --mutUpper xxx        Uppercase mutator style (default: Never)
-             xxx =        [startofword](anywhere)
+             xxx =        [startofword|anywhere]
   --mutUpperCount nn    Number of capitals to add (default: 2
   --mutNumeric xxx      Numeric mutator style (default: Never)
-               xxx =      [startofword](endofword_startorendofword_anywhere)
+               xxx =      [startofword|endofword|startorendofword|anywhere]
   --mutNumericCount nn  Number of numbers to add (default: 2
 
   -l --loaderdll path   Specifies a custom loader dll
