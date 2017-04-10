@@ -36,12 +36,14 @@ if the probability of everything is zero, the generator will explode spectacular
 
 
 Noun clauses are defined as follows:
+
 * Optional preposition (eg: amidst, in, over)
 * Optional article, demonstrative or pronoun (eg: a, the, this)
 * Optional adjective (eg: lucid, white)
 * Single or plural noun (eg: crate, sunlamps)
 
 Verb clauses are simpler like so:
+
 * Optional adverb (eg: quickly)
 * The verb in some tense. The single or plural of this verb depends on the noun preceding it (subject of the verb) (eg: burgles, exploded).
 
