@@ -145,6 +145,6 @@ But you can pass a different one into its constructor.
 You must inherit `RandomSourceBase` and override `byte[] GetRandomBytes(int numberOfBytes)` which produces some number of random bytes (this should be trivial for any low level random number generator). 
 The KeePass plugin uses KeePass's `CryptoRandomStream` instead.
 
-
+## Further Details
 
 For all the gory details of how to use the API, look at the console app or the test app (which counts words, combinations, does a couple of short benchmarks, dumps some statistics and more).
