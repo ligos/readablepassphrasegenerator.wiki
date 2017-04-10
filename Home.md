@@ -5,16 +5,17 @@ The Wiki is being migrated from Codeplex. It's not quite working just yet.
 
 # Readable Passphrase Generator #
 
-The Readable Passphrase Generator generates passphrases which are (mostly) grammatically correct but nonsensical. These are easy to remember (for humans) but difficult to guess (for humans and computers). 
+The Readable Passphrase Generator generates passphrases which are (mostly) grammatically correct but nonsensical.
+These are easy to remember (for humans) but difficult to guess (for humans and computers). 
 
 Developed in C# with a KeePass plugin, console app and public API.
 Runs wherever .NET or Mono is available.
 
 See [MakeMeAPassword](https://makemeapassword.org/generate/ReadablePassphrase) to generate readable passphrases online (without KeePass).
 
-[Click here for step-by-step instructions to install the KeePass plugin](KeePass-Plugin-Step-By-Step-Guide).
+**[Click here for step-by-step instructions to install the KeePass plugin](KeePass-Plugin-Step-By-Step-Guide).**
 
-[Download KeePass plugin or console app](https://bitbucket.org/ligos/readablepassphrasegenerator/downloads/)
+**[Download KeePass plugin or console app](https://bitbucket.org/ligos/readablepassphrasegenerator/downloads/)**
 
 If you like the Readable Passphrase Generator you can donate to support development, or just say thanks.
 
@@ -63,13 +64,17 @@ If you like the Readable Passphrase Generator you can donate to support developm
 * [Pluggable Dictionary Loader](Pluggable-Dictionary-Loader)
 * [Custom Phrase Description](Custom-Phrase-Description)
 
+## License
 
-	* Using the correct gender for pronouns
-		* eg: _the chair verbed his noun_ is incorrect, it should be _the chair verbed **its** noun_
+Readable Passphrase Generator is licensed under the [Apache License](), copyright Murray Grant.
+
+It may be used freely under the terms of the above license. 
+
 
 ## Why use it?
 
-Because you can make passphrases which are as strong as traditional "strong" passwords (8 letters long, upper, lower, numbers, etc) which you can memorise in 5 minutes instead of 5 days. (And its fun to read the phrases it generates!)
+Because you can make passphrases which are as strong as traditional "strong" passwords (8 letters long, upper, lower, numbers, etc) which you can memorise in 5 minutes instead of 5 days. 
+(And its fun to read the phrases it generates!)
 
 Use this passphrase to protect:
 
@@ -93,18 +98,27 @@ Some examples passphrases:
 
 ![XKCD Password Strength Comic](img/Home_password_strength.png)
 
-Because [XKCD](http://xkcd.com/) wrote a cool comic about [password strength](http://xkcd.com/936/)! And when [Jeff Atwood](http://www.codinghorror.com/blog/2011/09/cutting-the-gordian-knot-of-web-identity.html) and [Ars Technica](http://arstechnica.com/business/news/2011/10/when-passwords-attack-the-problem-with-aggressive-password-policies.ars) kick up a stink, well you listen.
+Because [XKCD](http://xkcd.com/) wrote a cool comic about [password strength](http://xkcd.com/936/)! 
+And when [Jeff Atwood](http://www.codinghorror.com/blog/2011/09/cutting-the-gordian-knot-of-web-identity.html) and [Ars Technica](http://arstechnica.com/business/news/2011/10/when-passwords-attack-the-problem-with-aggressive-password-policies.ars) kick up a stink, well you listen.
 
-More seriously, we're told the best password is at least ~~8 characters~~ [12 characters](http://arstechnica.com/security/2012/08/passwords-under-assault/) long, contains upper and lower case letters, numbers and punctuation symbols. Unfortunately, this makes the "best" password something which looks like gibberish and is, frankly, quite hard for ordinary people to remember.
+More seriously, we're told the best password is at least ~~8 characters~~ [12 characters](http://arstechnica.com/security/2012/08/passwords-under-assault/) long, contains upper and lower case letters, numbers and punctuation symbols. 
+Unfortunately, this makes the "best" password something which looks like gibberish and is, frankly, quite hard for ordinary people to remember.
 
 Perhaps something like: `3h4o.%\vJACj`
 
-I used to generate 12-16 character passwords like this and memorise them. It would commonly take up to two weeks of typing them in multiple times per day. All told, I've memorised perhaps 10 of these in my life. They get used for my KeePass database, Windows logons (at work and home) and Truecrypt volume, but nothing else because I can't afford to memorise any more (lest I memorise a password and my address falls out of my brain!).
+I used to generate 12-16 character passwords like this and memorise them. 
+It would commonly take up to two weeks of typing them in multiple times per day. 
+All told, I've memorised perhaps 10 of these in my life. 
+They get used for my KeePass database, Windows logons (at work and home) and Truecrypt volume, 
+but nothing else because I can't afford to memorise any more (lest I memorise a password and my address falls out of my brain!).
 
 That is all too hard!
 
-So we resort to taking a some word from the dictionary, capitalise a few letters, turn an o into a 0 and stick some punctuation at the end: like our friend {{ Tr0ubador&3 }}. Only problem is, while that is easy to remember (well, _easier_ according to XKCD), its also trivially easy for a computer to guess.
+So we resort to taking a some word from the dictionary, capitalise a few letters, turn an o into a 0 and stick some punctuation at the end: like our friend `Tr0ubador&3`. 
+Only problem is, while that is easy to remember (well, _easier_ according to XKCD), its also trivially easy for a computer to guess.
 
-I memorised `the statesman will burgle amidst lucid sunlamps` after typing it twice. And, even if some evil hacker knows my dictionary (which it will, because its included with this project), that passphrase is still equivalent to an 11 letter password with upper, lower, numbers and symbols (using the 13k word dictionary from version 0.13).
+I memorised `the statesman will burgle amidst lucid sunlamps` after typing it twice. 
+And, even if some evil hacker knows my dictionary (which it will, because its included with this project), 
+that passphrase is still equivalent to an 11 letter password with upper, lower, numbers and symbols (using the 13k word dictionary from version 0.13).
 
 Much, much easier, I think. (So does my wife!)
