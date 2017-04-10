@@ -6,22 +6,24 @@ To illustrate the Public API, I'll reproduce the examples from [How to Use the C
 
 The simplest possible usage to generate a single passphrase is as follows:
 
-```c#
-    var generator = new ReadablePassphraseGenerator();    // New up the generator.
-    var loader = new ExplicitXmlDictionaryLoader();    // New up the xml dictionary loader.
-    var dict = loader.LoadFrom();    // Load the default dictionary.
-    generator.SetDictionary(dict);    // Set the default dictionary.
-    var phrase = generator.Generate(PhraseStrength.Random);    // Generate a phrase.
+```
+#!c#
+var generator = new ReadablePassphraseGenerator();    // New up the generator.
+var loader = new ExplicitXmlDictionaryLoader();    // New up the xml dictionary loader.
+var dict = loader.LoadFrom();    // Load the default dictionary.
+generator.SetDictionary(dict);    // Set the default dictionary.
+var phrase = generator.Generate(PhraseStrength.Random);    // Generate a phrase.
 ```
 
 And if you want to calculate the combinations like the console app did:
 
-```c#
-    var combinations = generator.CalculateCombinations(PhraseStrength.Random);    
-    var min = combinations.Shortest;
-    var max = combinations.Longest;
-    var weightedAvg = combinations.OptionalAverage;
-    // Each of the above properties has a related one ending in AsEntropyBits as well.
+```
+#!c#
+var combinations = generator.CalculateCombinations(PhraseStrength.Random);    
+var min = combinations.Shortest;
+var max = combinations.Longest;
+var weightedAvg = combinations.OptionalAverage;
+// Each of the above properties has a related one ending in AsEntropyBits as well.
 ```
 
 Simple! 
@@ -32,7 +34,8 @@ Simple!
 
 To generate phrases of different strength, choose a different `PhraseStrength` enum value.
 
-```c#
+```
+#!c#
 var phrase = generator.Generate(PhraseStrength.Normal);    // Generate a phrase.
 ```
 
@@ -41,14 +44,16 @@ Each `PhraseStrength` enum corresponds to a particular collection of `Clause` ob
 You can see exactly what they look like in the static `Clause.CreatePhraseDescription()` methods. 
 And you can parse a textual version an `IEnumerable<Clause>` using the static `Clause.CreateCollectionFromTextString()` method (see [Custom Phrase Description](Custom-Phrase-Description) for this textual format). 
 
-```c#
+```
+#!c#
 var phraseDescription = Clause.CreateCollectionFromTextString( ... );
 var phrase = generator.Generate(phraseDescription);    // Generate a phrase.
 ```
 
 And for multiple phrases you'll need to use an extremely advanced feature of C#: a loop.
 
-```c#
+```
+#!c#
 for (int i = 0; i < 10; i++)
 {
     var phrase = generator.Generate(PhraseStrength.Normal);
@@ -64,7 +69,8 @@ They are based on the average length of the generated phrases by each PhraseStre
 
 You can also define your own custom random strengths by selecting your own combination of PhraseStrength values and passing them to `ReadablePassphraseGenerator.Generate(IEnumerable<PhraseStrength>)` overload like so:
 
-```c#
+```
+#!c#
 // New up a generator and load a dictionary as above.
 ...
 var options = new [] {
@@ -79,7 +85,8 @@ var phrase = generator.Generate(options);    // Generate a phrase based on one o
 ## API
 There are only a few methods on the generator. Most have overloads to choose between a `PhraseStrength` enum and `IEnumerable<Clause>`.
 
-```c#
+```
+#!c#
 public sealed class ReadablePassphraseGenerator
 {
     // This has overloads for files and streams.
