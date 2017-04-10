@@ -7,21 +7,21 @@ To illustrate the Public API, I'll reproduce the examples from [How to Use the C
 The simplest possible usage to generate a single passphrase is as follows:
 
 ```c#
-var generator = new ReadablePassphraseGenerator();    // New up the generator.
-var loader = new ExplicitXmlDictionaryLoader();    // New up the xml dictionary loader.
-var dict = loader.LoadFrom();    // Load the default dictionary.
-generator.SetDictionary(dict);    // Set the default dictionary.
-var phrase = generator.Generate(PhraseStrength.Random);    // Generate a phrase.
+    var generator = new ReadablePassphraseGenerator();    // New up the generator.
+    var loader = new ExplicitXmlDictionaryLoader();    // New up the xml dictionary loader.
+    var dict = loader.LoadFrom();    // Load the default dictionary.
+    generator.SetDictionary(dict);    // Set the default dictionary.
+    var phrase = generator.Generate(PhraseStrength.Random);    // Generate a phrase.
 ```
 
 And if you want to calculate the combinations like the console app did:
 
 ```c#
-var combinations = generator.CalculateCombinations(PhraseStrength.Random);    
-var min = combinations.Shortest;
-var max = combinations.Longest;
-var weightedAvg = combinations.OptionalAverage;
-// Each of the above properties has a related one ending in AsEntropyBits as well.
+    var combinations = generator.CalculateCombinations(PhraseStrength.Random);    
+    var min = combinations.Shortest;
+    var max = combinations.Longest;
+    var weightedAvg = combinations.OptionalAverage;
+    // Each of the above properties has a related one ending in AsEntropyBits as well.
 ```
 
 Simple! 
