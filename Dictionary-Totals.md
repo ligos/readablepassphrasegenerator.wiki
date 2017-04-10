@@ -1,6 +1,6 @@
 # Why Two Different Dictionary Totals?
 
-![Word Count](img/Dictionary Totals_TwoTotals.png)
+![Word Count](img/Dictionary_Totals_TwoTotals.png)
 
 Surely there's only one way to count the number of words in the dictionary!?! Right?
 
