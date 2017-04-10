@@ -62,7 +62,7 @@ The full list of what PhraseStrengths each Random version is working from is at 
 The _Strong_ phrase strength looks like this (simplified):
 
 ```
-<noun> <verb> [optional adjective](optional-adjective) <noun>
+<noun> <verb> [optional adjective] <noun>
 ```
 
 And it's numbers are (for the 0.9.0 dictionary):
@@ -89,7 +89,8 @@ Max = 64,720,092,128,167,100,000 (or 65.81 bits)
 Avg = 7,737,134,600,467,430,000  (or 62.75 bits)
 ```
 
-**StrongRequired** has slightly lower maximum (because technically an optional component counts as another combination; it might be there or not), but much higher minimum and average. But also has a much narrower range; that is, it generates complex phrases more consistently.
+**StrongRequired** has slightly lower maximum (because technically an optional component counts as another combination; it might be there or not), but much higher minimum and average. 
+But also has a much narrower range; that is, it generates complex phrases more consistently.
 
 ```
 Min = 5,938,590,153,867,540,000  (or 62.36 bits)
@@ -133,8 +134,8 @@ I haven't included the weightings for optional components; if you want those you
 (Keep in mind that a noun will include factors for an article / demonstrative, plural / singular. And verbs have factors for tense, transitive / intransitive and interrogative).
 
 * **Normal**: `<noun> <verb> <noun>`
-* **Strong**: `<noun> <verb> [preposition](preposition) [adjective](adjective) <noun>`
-* **Insane**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>`
+* **Strong**: `<noun> <verb> [preposition] [adjective] <noun>`
+* **Insane**: `<noun> [adjective] [adverb] <verb> [adverb] [preposition] [adjective] <noun>`
 * **NormalAnd**: `<noun> <verb> <noun> and <noun>`
 * **NormalSpeech**: `<noun> <speech verb> <noun> <verb> <noun>`
 * **NormalEqual**: `<noun> <verb> <noun>`
@@ -143,19 +144,19 @@ I haven't included the weightings for optional components; if you want those you
 * **NormalRequired**: `<noun> <verb> <noun>`
 * **NormalRequiredAnd**: `<noun> <verb> <noun> and <noun>`
 * **NormalRequiredSpeech**: `<noun> <speech verb> <noun> <verb> <noun>`
-* **StrongAnd**: `<noun> <verb> [preposition](preposition) [adjective](adjective) <noun> and <noun>`
-* **StrongSpeech**: `<noun> <speech verb> <noun> <verb> [preposition](preposition) [adjective](adjective) <noun>`
-* **StrongEqual**: `<noun> <verb> [preposition](preposition) [adjective](adjective) <noun>`
-* **StrongEqualAnd**: `<noun> <verb> [preposition](preposition) [adjective](adjective) <noun> and <noun>`
-* **StrongEqualSpeech**: `<noun> <speech verb> <noun> <verb> [preposition](preposition) [adjective](adjective) <noun>`
+* **StrongAnd**: `<noun> <verb> [preposition] [adjective] <noun> and <noun>`
+* **StrongSpeech**: `<noun> <speech verb> <noun> <verb> [preposition] [adjective] <noun>`
+* **StrongEqual**: `<noun> <verb> [preposition] [adjective] <noun>`
+* **StrongEqualAnd**: `<noun> <verb> [preposition] [adjective] <noun> and <noun>`
+* **StrongEqualSpeech**: `<noun> <speech verb> <noun> <verb> [preposition] [adjective] <noun>`
 * **StrongRequired**: `<noun> <verb> <preposition> <adjective> <noun>`
 * **StrongRequiredAnd**: `<noun> <verb> <preposition> <adjective> <noun> and <noun>`
 * **StrongRequiredSpeech**: `<noun> <speech verb> <noun> <verb> <preposition> <adjective> <noun>`
-* **InsaneAnd**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun> and <noun>`
-* **InsaneSpeech**: `<noun> <speech verb> <noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>`
-* **InsaneEqual**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>`
-* **InsaneEqualAnd**: `<noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>  and <noun>`
-* **InsaneEqualSpeech**: `<noun> <speech verb> <noun> [adjective](adjective)(adjective) [adverb](adverb)(adverb) <verb> [adverb](adverb)(adverb) [preposition](preposition) [adjective](adjective)(adjective) <noun>`
+* **InsaneAnd**: `<noun> [adjective] [adverb] <verb> [adverb] [preposition] [adjective] <noun> and <noun>`
+* **InsaneSpeech**: `<noun> <speech verb> <noun> [adjective] [adverb] <verb> [adverb] [preposition] [adjective] <noun>`
+* **InsaneEqual**: `<noun> [adjective] [adverb] <verb> [adverb] [preposition] [adjective] <noun>`
+* **InsaneEqualAnd**: `<noun> [adjective] [adverb] <verb> [adverb] [preposition] [adjective] <noun> and <noun>`
+* **InsaneEqualSpeech**: `<noun> <speech verb> <noun> [adjective] [adverb] <verb> [adverb] [preposition] [adjective] <noun>`
 * **InsaneRequired**: `<noun> <adjective> <adverb> <verb> <adverb> <preposition> <adjective> <noun>`
 * **InsaneRequiredSpeech**: `<noun> <speech verb> <noun> <adjective> <adverb> <verb> <adverb> <preposition> <adjective> <noun>`
 * **InsaneRequiredAnd**: `<noun> <adjective> <adverb> <verb> <adverb> <preposition> <adjective> <noun> and <noun>`
