@@ -7,7 +7,7 @@ And I see no reason why a Mono developer couldn't reference the assembly can cal
 
 **Important** If you run into problems running under Linux, make sure you have the full mono framework installed (eg: `apt-get install mono-complete`)
 
-![Screenshot Running In Ubuntu 16.04](img/Running_Under_Linux_RunningInLinuxMint.png)
+![Screenshot Running In Ubuntu 16.04](img/Running_Under_Linux_RunningInUbuntu.png)
 
 ![Screenshot Running The Console App](img/Running_Under_Linux_RunningConsoleInLinux.png)
 
