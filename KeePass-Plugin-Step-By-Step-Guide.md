@@ -2,6 +2,8 @@
 
 Note: this assumes you have already downloaded and installed [KeePass Password Safe](http://keepass.info/index.html).
 
+If you are running Linux, please see [Running Under Linux](Running-Under-Linux)
+
 ## Step By Step Guide
 
 **1. Download the plugin.**

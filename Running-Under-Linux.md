@@ -1,11 +1,13 @@
 # Running Under *nix
 
-The Readable Passphrase Generator has been tested under Linux (Ubuntu 12.04 to be specific). 
+The Readable Passphrase Generator has been tested under Linux (Ubuntu 16.04 to be specific). 
 It will likely work anywhere [Mono](http://www.mono-project.com) 2.10 or newer is available. 
 Both the plugin and the console versions work just fine. 
 And I see no reason why a Mono developer couldn't reference the assembly can call methods directly.
 
-![Screenshot Running In Linux Mint 13](img/Running_Under_Linux_RunningInLinuxMint.png)
+**Important** If you run into problems running under Linux, make sure you have the full mono framework installed (eg: `apt-get install mono-complete`)
+
+![Screenshot Running In Ubuntu 16.04](img/Running_Under_Linux_RunningInLinuxMint.png)
 
 ![Screenshot Running The Console App](img/Running_Under_Linux_RunningConsoleInLinux.png)
 
