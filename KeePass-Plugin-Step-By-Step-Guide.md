@@ -16,6 +16,10 @@ OR from KeePass version 2.34, in the **Plugins** folder
 
 ![Plugin in KeePass Folder](img/KeePass_Plugin_Step_By_Step_Guide_PluginInFolder.png)
 
+**2a. Linux Only - Install The Entire Mono Framework**
+
+Eg: `apt-get install mono-complete`. See [Running Under Linux](Running-Under-Linux) for more information.
+
 **3. Open KeePass.** (If KeePass crashes because of the plugin, [whinge and complain](https://bitbucket.org/ligos/readablepassphrasegenerator/issues?status=new&status=open) to me)
 
 ![Start KeePass - Windows 10](img/KeePass_Plugin_Step_By_Step_Guide_Windows10_StartKeePass.png) ![Start KeePass - Windows 7](img/KeePass_Plugin_Step_By_Step_Guide_Windows7_StartKeePass.png)
