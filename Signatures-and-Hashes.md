@@ -23,10 +23,15 @@ If you really want to verify your downloads, **use the PGP signature**.
 ## PGP Public Key
 
 *User-ID*: Murray Grant (BitBucket Code Signing) <bitbucket@ligos.net>
+
 *Validity*: from 2017-05-08 21:36 until forever
+
 *Certificate type*: 2,048-bit RSA (secret key available)
+
 *Certificate usage*: Signing EMails and Files, Encrypting EMails and Files, Certifying other Certificates
+
 *Key-ID*: 622EDAF0
+
 *Fingerprint*: 181278846ED12B2D4B8BD77393219E8E622EDAF0
 
 
