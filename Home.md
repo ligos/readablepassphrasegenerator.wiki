@@ -50,6 +50,7 @@ If you like the Readable Passphrase Generator you can donate to support developm
 * [Academic Papers on Passphrases](Academic-Papers-on-Passphrases)
 * [Version 0.17 Fix for Non-Random Passphrases](0.17.0-Fix-for-Non-Random-Passphrases)
 * [Donate](Donate)
+* [Verify Downloads](Signatures-and-Hashes)
 * [Contact Murray](Contact)
 
 ## Programmer Documentation

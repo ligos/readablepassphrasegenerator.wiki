@@ -45,4 +45,4 @@ Want more options? [KeePass Plugin Details](KeePass-Plugin-Details)
 
 Need numbers or capitals in your password? [Complying with Complexity Rules (Mutators)](Complying-with-Complexity-Rules-(Mutators))
 
-
+Want to verify your downloads are legit? [Signatures-and-Hashes]
