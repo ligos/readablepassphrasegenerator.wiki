@@ -6,3 +6,5 @@ Unfortunately, BitBucket does not have a discussion forum.
 Your best bet is the issue tracker above.
 
 Alternately, contact Murray via email at [bitbucket@ligos.net](mailto:bitbucket@ligos.net)
+
+Or, use [keybase](https://keybase.io/ligos)

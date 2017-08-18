@@ -16,8 +16,9 @@ They are much more likely to be tampered with due to my BitBucket account being 
 And in either of those cases any bad guy who posts a malicious ZIP or PLGX file can just as easily post the correct hash.
 
 If you really want to verify your downloads, **use the PGP signature**.
-(Although you still need to trust that really is a PGP key I control).
 
+I have mirrored the PGP public key and all signatures on my [public keybase filesystem](https://keybase.pub/ligos/).
+This ties several social network accounts and domain names to a PGP key (albeit different from the one below).
 
 
 ## PGP Public Key
