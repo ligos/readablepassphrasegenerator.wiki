@@ -20,6 +20,8 @@ If you really want to verify your downloads, **use the PGP signature**.
 I have mirrored the PGP public key and all signatures on my [public keybase filesystem](https://keybase.pub/ligos/).
 This ties several social network accounts and domain names to a PGP key (albeit different from the one below).
 
+If you want further evidence of my sole ownership of the PGP key pair, you'll need to find someone who can verify it personally and attest as such in Sydney, Australia.
+
 
 ## PGP Public Key
 
@@ -86,4 +88,53 @@ Public key (hash algorithm: sha1):
 7f021cda
 
 Public key token is aacd6bbb302d670a
+```
+
+## How to Verify Using GPG
+
+* Import the public PGP block, from above, into your GPG key store.
+* Download the zip / plgx and associated signature txt files.
+* Remove everything from the signature txt file except the PGP signature block.
+* Rename the text file to `.asc`, if it makes you feel better.
+* Run `gpg --verify <signature file> <zip or plgx file>`
+
+Example:
+
+```
+PS C:\Users\msn\Downloads> cat '.\PassphraseGenerator Console 1.0.0.zip.txt'
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2
+
+iQEcBAABCAAGBQJZEFokAAoJEJMhno5iLtrwk5YH/RjttHIidfsDQZFn7u4rkqyv
+JyuWzGLkjHm7P9LSG0EhTniqZecZvBrVQmBbuMEcd74Si+MARBdEG+sHq/cLAEPV
+vKAnG9Ji179lDfB8mrylin0RHR/3uQLQxP9ms4g7Wf4ayp73TuQ85GP5+ILI7PQk
+iinvof2PKguyD9/Yx13yNSTqeD0gY2fA1rEjgr0hLWZusoFZdD6A4AAWNpIvQtMO
+BCYvqaNiMe/Kl5qvrsrJFiKwWdXXwPSsMtfZncLx4OjD9odfdalKG+a4V1jtUORG
+iZrMfiOBu0Stiy27XgNTxac4+8mdSmuagEbJ6dehuCjHVTnmgTxnGaFvsf/k/SQ=
+=Hhz0
+-----END PGP SIGNATURE-----
+PS C:\Users\msn\Downloads> gpg --verify '.\PassphraseGenerator Console 1.0.0.zip.txt' '.\PassphraseGenerator Console 1.0.0.zip'
+gpg: Signature made 05/08/17 21:44:36 AUS Eastern Standard Time
+gpg:                using RSA key 93219E8E622EDAF0
+gpg: Good signature from "Murray Grant (BitBucket Code Signing) <bitbucket@ligos.net>" [ultimate]
+PS C:\Users\msn\Downloads>
+
+
+PS C:\Users\msn\Downloads> cat '.\ReadablePassphrase 1.0.0.plgx.txt'
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2
+
+iQEcBAABCAAGBQJZEFqWAAoJEJMhno5iLtrw9sQH/3xAgMMW3y6z61+neI/UoF00
+osv/T0gf9D7CK0xvggmknsrr9te4ZJVQXU+e2VjZSh8gTt0U51yxkWElsijzpuqJ
+0hCoyWLiuT5gWL/E9dD9sLRMlAeY9n3jNeF9abCnnfR41RIBxCTqCmlni4sq0NM1
+s4QRvf/K0UJm9xzt+0t13Amn1b/Thzb8PQGBSfEA8sPqaaUE8VlXPucjmNX/fgkX
+O4eaTJqmVIot4cnHJYzxys72x4w0YYwClDcPhmFh0nSZxi5lUDJWOEMNnDlKmRXA
+kYYe9uDGxmC7se44AYk7FoAl/lNqQ1d64lXoGj3U1zxesFikYmMaDsHzWLssRTI=
+=RLtW
+-----END PGP SIGNATURE-----
+PS C:\Users\msn\Downloads> gpg --verify '.\ReadablePassphrase 1.0.0.plgx.txt' '.\ReadablePassphrase 1.0.0.plgx'
+gpg: Signature made 05/08/17 21:46:30 AUS Eastern Standard Time
+gpg:                using RSA key 93219E8E622EDAF0
+gpg: Good signature from "Murray Grant (BitBucket Code Signing) <bitbucket@ligos.net>" [ultimate]
+PS C:\Users\msn\Downloads>
 ```
