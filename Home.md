@@ -22,6 +22,9 @@ If you like the Readable Passphrase Generator you can donate to support developm
 
 
 ## Recent Changes
+* Version 1.1.0
+    * Update to target .NET 4.0.
+	* Fix bug where [KeePass plugin crashes when using `&` as a word separator].
 * Version 1.0.0
 	* Fix bug where None word separator can still include some spaces.
 	* Fix bug where Space and None word separators were swapped.
