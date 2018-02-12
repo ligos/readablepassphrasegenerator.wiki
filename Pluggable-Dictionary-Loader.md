@@ -21,19 +21,20 @@ and how I provide a variety of custom overloads for different scenarios (eg: loa
 
 An example of how to reference the generator with a custom loader:
 
-``` c#
-    // You could add extra arguments to your loader constructor if you want.
-    var loader = new MyCustomLoader();    
-    // How you get your dictionary source is, of course, totally up to you.
-    var source = GetCustomSource();
-    // You can either use the connection string style here.
-    // Or your own overload based on the type of GetCustomSource().
-    var dict = loader.Load(source);
-    // Finally, you need to connect the generator and your newly loaded dictionary.
-    var generator = new ReadablePassphraseGenerator();
-    generator.SetDictionary(dict);
-    // Now you're ready to generate readable passphrases!
-    var passphrase = generator.Generate();
+```
+#!c#
+// You could add extra arguments to your loader constructor if you want.
+var loader = new MyCustomLoader();    
+// How you get your dictionary source is, of course, totally up to you.
+var source = GetCustomSource();
+// You can either use the connection string style here.
+// Or your own overload based on the type of GetCustomSource().
+var dict = loader.Load(source);
+// Finally, you need to connect the generator and your newly loaded dictionary.
+var generator = new ReadablePassphraseGenerator();
+generator.SetDictionary(dict);
+// Now you're ready to generate readable passphrases!
+var passphrase = generator.Generate();
 ```
 
 An example of how to use a custom loader from the console app (all on one line):
