@@ -22,6 +22,9 @@ If you like the Readable Passphrase Generator you can donate to support developm
 
 
 ## Recent Changes
+* Version 1.1.1
+    * Change update site to [makemeapassword.ligos.net](https://makemeapassword.ligos.net).
+	* Add KeyBase site as contact info.
 * Version 1.1.0
     * Update to target .NET 4.0.
 	* Fix bug where [KeePass plugin crashes when using `&` as a word separator](https://bitbucket.org/ligos/readablepassphrasegenerator/issues/11/crash-when-entering-multiple-characters-in).
