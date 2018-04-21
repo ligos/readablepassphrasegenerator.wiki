@@ -1,6 +1,6 @@
 # Signatures and Hashes
 
-From version 1.0.0, all releases (ZIP and PLGX files) have hashes and PGP signature to verify their authenticity.
+From version 1.0.0, all releases (ZIP and PLGX files) have hashes, PGP and [KeyBase](https://keybase.io) signatures to verify their authenticity.
 The PGP public key is listed below.
 
 All versions (from 0.1 onwards) are signed with a [.NET Strong Name](https://msdn.microsoft.com/en-us/library/k5b5tt23.aspx), which can be used to verify the DDLs and EXEs (but not the ZIP and PLGX files). The public key is located in the [Mercurial repository](https://bitbucket.org/ligos/readablepassphrasegenerator/src/bbecc9b736c67c174648b9a3e9303389f403e185/trunk/ReadablePassphrase/MurrayGrant.public.snk?at=default), and below.
@@ -15,10 +15,12 @@ That is, the files are highly unlikely to be tampered with during download (beca
 They are much more likely to be tampered with due to my BitBucket account being hacked, or BitBucket themselves changing the file on their server.
 And in either of those cases any bad guy who posts a malicious ZIP or PLGX file can just as easily post the correct hash.
 
-If you really want to verify your downloads, **use the PGP signature**.
+If you really want to verify your downloads, **use the PGP or KeyBase signatures**.
 
 I have mirrored the PGP public key and all signatures on my [public keybase filesystem](https://keybase.pub/ligos/).
-This ties several social network accounts and domain names to a PGP key (albeit different from the one below).
+As of version 1.1.1 (released 2018-04-21), the below PGP key is part of my KeyBase public profile.
+My KeyBase profile is [https://keybase.io/ligos](https://keybase.io/ligos).
+(Note that the signing keys for PGP & KeyBase are different).
 
 If you want further evidence of my sole ownership of the PGP key pair, you'll need to find someone who can verify it personally and attest as such in Sydney, Australia.
 
@@ -136,5 +138,23 @@ PS C:\Users\msn\Downloads> gpg --verify '.\ReadablePassphrase 1.0.0.plgx.txt' '.
 gpg: Signature made 05/08/17 21:46:30 AUS Eastern Standard Time
 gpg:                using RSA key 93219E8E622EDAF0
 gpg: Good signature from "Murray Grant (BitBucket Code Signing) <bitbucket@ligos.net>" [ultimate]
+PS C:\Users\msn\Downloads>
+```
+
+## How to Verify Using KeyBase
+
+* Download the zip / plgx and associated signature txt files.
+* Remove everything from the signature txt file except the single line starting with `BEGIN KEYBASE SALTPACK DETACHED SIGNATURE.`
+* Rename the text file to `.asc`, if it makes you feel better.
+* Run `keybase verify -d <signature file> -i <zip or plgx file>`
+
+Example:
+
+```
+PS C:\Users\msn\Downloads> cat '.\ReadablePassphrase 1.1.1.plgx.keybase.asc'
+BEGIN KEYBASE SALTPACK DETACHED SIGNATURE. kXR7VktZdyH7rvq v5weRa8moLXtsPx 1HB5gQmN1wVxZgq P8w5myeex0QH59F sxVTEupRMAbKyzu E31Jvb5rnhd0ujW houueotpNaURv6M tDssk8aoe5fwd4m VwUBeq8q4bNRbfQ 8n3iqL2Xq2VEVa5 cRCtrEgv7aLnb4o NoPKat60ZYMsFmC q. END KEYBASE SALTPACK DETACHED SIGNATURE.
+PS C:\Users\msn\Downloads> keybase verify -d '.\ReadablePassphrase 1.1.1.plgx.keybase.asc' -i '.\ReadablePassphrase 1.1.
+1.plgx'
+Signature verified. Signed by ligos (you).
 PS C:\Users\msn\Downloads>
 ```
