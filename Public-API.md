@@ -2,18 +2,18 @@
 
 To illustrate the Public API, I'll reproduce the examples from [How to Use the Console App](How-to-Use-the-Console-App) in C#.
 
-## A Single Phrase
+Use the [NuGet package] to install the API.
 
-The simplest possible usage to generate a single passphrase is as follows:
+## Getting Started
+
+Once you have installed the nuget package, the simplest usage is:
 
 ```
 #!c#
-var generator = new ReadablePassphraseGenerator();    // New up the generator.
-var loader = new ExplicitXmlDictionaryLoader();    // New up the xml dictionary loader.
-var dict = loader.LoadFrom();    // Load the default dictionary.
-generator.SetDictionary(dict);    // Set the default dictionary.
+var generator = MurrayGrant.ReadablePassphrase.Generator.Create();    // Create the generator.
 var phrase = generator.Generate(PhraseStrength.Random);    // Generate a phrase.
 ```
+
 
 And if you want to calculate the combinations like the console app did:
 
@@ -82,6 +82,26 @@ var options = new [] {
 var phrase = generator.Generate(options);    // Generate a phrase based on one of the options provided.
 ```
 
+
+## Cache the Default Dictionary
+
+Loading the dictionary involves decompressing and deserialising an XML file.
+Rather than reloading the default dictionary every time, you can cache it.
+
+```
+#!c#
+private static WordDictionary CachedDictionary;
+
+// Cache the dictionary (not entirely threadsafe, but close enough).
+if (CachedDictionary == null) {
+	CachedDictionary = MurrayGrant.ReadablePassphrase.Dictionaries.Load();
+}
+var generator = MurrayGrant.ReadablePassphrase.Generator.Create(words: CachedDictionary);    // Create the generator.
+var phrase = generator.Generate(PhraseStrength.Random);    // Generate a phrase.
+```
+
+
+
 ## API
 There are only a few methods on the generator. Most have overloads to choose between a `PhraseStrength` enum and `IEnumerable<Clause>`.
 
@@ -147,4 +167,6 @@ The KeePass plugin uses KeePass's `CryptoRandomStream` instead.
 
 ## Further Details
 
-For all the gory details of how to use the API, look at the console app or the test app (which counts words, combinations, does a couple of short benchmarks, dumps some statistics and more).
+For all the gory details of how to use the API, look at the [Console app](https://bitbucket.org/ligos/readablepassphrasegenerator/src/0eacdb1be95180932eac132729f1ff3c44912493/trunk/Generator/Program.cs?at=default&fileviewer=file-view-default) or the [Test app](https://bitbucket.org/ligos/readablepassphrasegenerator/src/0eacdb1be95180932eac132729f1ff3c44912493/trunk/Test/Program.cs?at=default&fileviewer=file-view-default) (which counts words, combinations, does a couple of short benchmarks, dumps some statistics and more).
+
+

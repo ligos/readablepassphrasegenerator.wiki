@@ -1,6 +1,21 @@
 # How To Use The Console app
 
-The console app exposes most functionality of the generator. Here are a few basic usages.
+The console app exposes most functionality of the generator. 
+This page outlines some Here are a few basic usages.
+
+## Wait Up! Do I Want the .NET Core One?
+
+As of July 2018, there are two console apps: one for the main .NET Framework 4.5.2+ (named `PassphraseGenerator Console <version>.zip`) and the other for .NET Core 2.1+ (named `PassphraseGenerator Console NetCore <version>.zip`).
+
+There is no functional difference between the two.
+Which one you choose depends on if you are using .NET Core or Mono or .NET on Windows.
+
+If you're using Mono or Windows, choose `PassphraseGenerator Console <version>.zip`.
+
+If you're using .NET Core, you need `PassphraseGenerator Console NetCore <version>.zip`.
+
+And if you're using KeePass, download the `plgx` file!
+
 
 ## Output
 
@@ -288,3 +303,20 @@ how does the defector lift their lifeboat
 
 The `-q` option will only show the resulting passphrases. 
 If you want to use the console app and standard output to get your passphrases (perhaps to pipe into some other program), this is they way to go.
+
+
+## Running With .NET Core / Mono
+
+Running with [.NET Core](https://docs.microsoft.com/en-us/dotnet/core/) or [Mono](http://www.mono-project.com) is very similar, but you need to use a slightly different command.
+
+```
+$ mono PassphraseGenerator.exe -c 1 -q
+their rule airbrushes a subtitle and a linchpin
+
+$ dotnet PassphraseGenerator.dll -c 1 -q
+the therapists were upstaging their kazoo
+```
+
+.NET Core requires `PassphraseGenerator Console NetCore <version>.zip` and should invoke the **DLL**.
+
+Mono requires `PassphraseGenerator Console <version>.zip` and should invoke the **EXE**.

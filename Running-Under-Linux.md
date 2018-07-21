@@ -1,17 +1,20 @@
 # Running Under *nix
 
 The Readable Passphrase Generator has been tested under Linux (Ubuntu 16.04 to be specific). 
-It will likely work anywhere [Mono](http://www.mono-project.com) 2.10 or newer is available. 
-Both the plugin and the console versions work just fine. 
-And I see no reason why a Mono developer couldn't reference the assembly can call methods directly.
+It should work anywhere [Mono](http://www.mono-project.com) 2.10 or newer is available,
+OR where [.NET Core](https://docs.microsoft.com/en-us/dotnet/core/) 2.1 or newer is available.
+The plugin and console app are supported under Mono, but just the console app is supported with .NET Core.
+The core `ReadablePassphrase.dll` library is a .NET Standard library and is available on [NuGet]; Linux developers can reference it as they need.
 
-**Important** If you run into problems running under Linux, make sure you have the full mono framework installed (eg: `apt-get install mono-complete`)
+**Important** If you run into problems running under Linux with Mono, make sure you have the full Mono framework installed (eg: `apt-get install mono-complete`)
 
 ![Screenshot Running In Ubuntu 16.04](img/Running_Under_Linux_RunningInUbuntu.png)
 
 ![Screenshot Running The Console App](img/Running_Under_Linux_RunningConsoleInLinux.png)
 
-## How-to
+![Screenshot Running The Console App on Debian 9 on WSL](img/Running_Under_Linux_RunningConsoleInWSL.png)
+
+## How-to - KeePass Plugin
 
 * Install the full mono developer toolkit
     * `sudo apt-get install mono-complete`
@@ -21,6 +24,13 @@ And I see no reason why a Mono developer couldn't reference the assembly can cal
 * **OR**, make sure you run a root-permission file manager when copying, eg: `gksudo nautilus`
 
 Thanks to Phil for some additional pointers here.
+
+## How-to - Console App (.NET Core)
+
+* [Install .NET Core](https://www.microsoft.com/net/download/linux) for your Linux distribution
+* [Download the Console app](https://bitbucket.org/ligos/readablepassphrasegenerator/downloads/) marked `PassphraseGenerator Console NetCore <version>.zip` and unzip.
+* Run with `dotnet PassphraseGenerator.dll`.
+
 
 ## Your Plugin is Incompatible!
 
@@ -44,7 +54,7 @@ But those days are long gone.
 I really don't know what I'm doing in the Unix world. 
 And I'm painfully aware of that. 
 
-That the plugin works at all is a testament to Mono's developers. 
+That the plugin works at all is a testament to the Mono and .NET Core developers. 
 So I'd gladly take the advice of any Unix or Linux developer if I'm wrong about, well, anything I say here.
 
 ## What Goes Wrong

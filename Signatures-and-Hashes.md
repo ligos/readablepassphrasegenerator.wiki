@@ -1,6 +1,6 @@
 # Signatures and Hashes
 
-From version 1.0.0, all releases (ZIP and PLGX files) have hashes, PGP and [KeyBase](https://keybase.io) signatures to verify their authenticity.
+From version 1.0.0, all releases (ZIP, PLGX and NUPKG files) have hashes, PGP and [KeyBase](https://keybase.io) signatures to verify their authenticity.
 The PGP public key is listed below.
 
 All versions (from 0.1 onwards) are signed with a [.NET Strong Name](https://msdn.microsoft.com/en-us/library/k5b5tt23.aspx), which can be used to verify the DDLs and EXEs (but not the ZIP and PLGX files). The public key is located in the [Mercurial repository](https://bitbucket.org/ligos/readablepassphrasegenerator/src/bbecc9b736c67c174648b9a3e9303389f403e185/trunk/ReadablePassphrase/MurrayGrant.public.snk?at=default), and below.
@@ -8,6 +8,7 @@ All versions (from 0.1 onwards) are signed with a [.NET Strong Name](https://msd
 ## Caveats
 
 Note that the Strong Name key provides some evidence that the DLL / EXE has not been tampered with, it is [entirely possible to circumvent](http://stackoverflow.com/questions/369248/can-strong-naming-an-assembly-be-used-to-verify-the-assembly-author).
+The KeePass Plugin is signed with a Strong Name, NuGet packages for .NET Standard are not.
 
 Note that BitBucket uses HTTPS for all connections (including uploading and downloading releases).
 Thus the hashes **do not** provide any real authenticity.
