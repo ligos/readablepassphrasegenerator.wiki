@@ -1,10 +1,12 @@
 # Running Under *nix
 
-The Readable Passphrase Generator has been tested under Linux (Ubuntu 16.04 to be specific). 
+The Readable Passphrase Generator has been tested under Linux using Mono and .NET Core. 
+
 It should work anywhere [Mono](http://www.mono-project.com) 2.10 or newer is available,
 OR where [.NET Core](https://docs.microsoft.com/en-us/dotnet/core/) 2.1 or newer is available.
+
 The plugin and console app are supported under Mono, but just the console app is supported with .NET Core.
-The core `ReadablePassphrase.dll` library is a .NET Standard library and is available on [NuGet]; Linux developers can reference it as they need.
+The core `ReadablePassphrase.dll` library is a .NET Standard library and is available on [NuGet](https://www.nuget.org/packages/ReadablePassphrase/); Linux developers can reference it as they need.
 
 **Important** If you run into problems running under Linux with Mono, make sure you have the full Mono framework installed (eg: `apt-get install mono-complete`)
 
