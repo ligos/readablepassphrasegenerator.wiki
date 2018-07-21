@@ -2,7 +2,7 @@
 
 To illustrate the Public API, I'll reproduce the examples from [How to Use the Console App](How-to-Use-the-Console-App) in C#.
 
-Use the [NuGet package] to install the API.
+Use the [NuGet package](https://www.nuget.org/packages/ReadablePassphrase) to install the API.
 
 ## Getting Started
 
