@@ -13,7 +13,7 @@ Or [Steven Zeck's Javascript port](https://saintly.zeck.net/readablepassphrase/)
 
 **[Click here for step-by-step instructions to install the KeePass plugin](KeePass-Plugin-Step-By-Step-Guide).**
 
-**[Download KeePass plugin or console app](https://bitbucket.org/ligos/readablepassphrasegenerator/downloads/)**
+**[Download KeePass plugin or console app](../releases)**
 
 **[Developers can install from NuGet](https://www.nuget.org/packages/ReadablePassphrase/)** ([and see the API](Public-API))
 
@@ -51,7 +51,7 @@ If you like the Readable Passphrase Generator you can donate to support developm
 ## User Documentation
 
 * [Step By Step Instructions for Installing KeePass Plugin](KeePass-Plugin-Step-By-Step-Guide)
-* [Generate Readable Passphrases Online Without KeePass](https://makemeapassword.org/generate/ReadablePassphrase)
+* [Generate Readable Passphrases Online Without KeePass](https://makemeapassword.ligos.net/generate/ReadablePassphrase)
 * [KeePass Plugin Details](KeePass-Plugin-Details)
 * [Generate Readable Passphrases By Default in KeePass](Generate-Readable-Passphrases-By-Default-in-KeePass)
 * [Complying with Complexity Rules (Mutators)](Complying-with-Complexity-Rules-(Mutators))

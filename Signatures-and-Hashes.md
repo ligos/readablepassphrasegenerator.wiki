@@ -1,36 +1,95 @@
 # Signatures and Hashes
 
 From version 1.0.0, all releases (ZIP, PLGX and NUPKG files) have hashes, PGP and [KeyBase](https://keybase.io) signatures to verify their authenticity.
-The PGP public key is listed below.
+The PGP public keys are listed below.
 
-All versions (from 0.1 onwards) are signed with a [.NET Strong Name](https://msdn.microsoft.com/en-us/library/k5b5tt23.aspx), which can be used to verify the DDLs and EXEs (but not the ZIP and PLGX files). The public key is located in the [Mercurial repository](https://bitbucket.org/ligos/readablepassphrasegenerator/src/bbecc9b736c67c174648b9a3e9303389f403e185/trunk/ReadablePassphrase/MurrayGrant.public.snk?at=default), and below.
+All versions (from 0.1 onwards) are signed with a [.NET Strong Name](https://msdn.microsoft.com/en-us/library/k5b5tt23.aspx), which can be used to verify the DDLs and EXEs (but not the ZIP and PLGX files). The public key is located in [Github](https://github.com/ligos/readablepassphrasegenerator/blob/master/trunk/ReadablePassphrase/MurrayGrant.public.snk), and below.
 
 ## Caveats
 
-Note that the Strong Name key provides some evidence that the DLL / EXE has not been tampered with, it is [entirely possible to circumvent](http://stackoverflow.com/questions/369248/can-strong-naming-an-assembly-be-used-to-verify-the-assembly-author).
+Note that the Strong Name key provides some evidence that the DLL / EXE has not been tampered with, it is [entirely possible to circumvent](http://stackoverflow.com/questions/369248/can-strong-naming-an-assembly-be-used-to-verify-the-assembly-author) and doesn't stop the plugin from being loaded by the .NET runtime.
 The KeePass Plugin is signed with a Strong Name, NuGet packages for .NET Standard are not.
 
-Note that BitBucket uses HTTPS for all connections (including uploading and downloading releases).
+Note that GitHub uses HTTPS for all connections (including uploading and downloading releases).
 Thus the hashes **do not** provide any real authenticity.
 That is, the files are highly unlikely to be tampered with during download (because of HTTPS). 
-They are much more likely to be tampered with due to my BitBucket account being hacked, or BitBucket themselves changing the file on their server.
+They are much more likely to be tampered with due to my GitHub account being hacked, or GitHub themselves changing the file on their server.
 And in either of those cases any bad guy who posts a malicious ZIP or PLGX file can just as easily post the correct hash.
 
 If you really want to verify your downloads, **use the PGP or KeyBase signatures**.
 
-I have mirrored the PGP public key and all signatures on my [public keybase filesystem](https://keybase.pub/ligos/).
-As of version 1.1.1 (released 2018-04-21), the below PGP key is part of my KeyBase public profile.
+I have mirrored the PGP public keys and all signatures on my [public keybase filesystem](https://keybase.pub/ligos/), and on my [GitHub profile](https://github.com/ligos).
+As of version 1.1.1 (released 2018-04-21), the below PGP keys are part of my KeyBase public profile.
 My KeyBase profile is [https://keybase.io/ligos](https://keybase.io/ligos).
 (Note that the signing keys for PGP & KeyBase are different).
 
 If you want further evidence of my sole ownership of the PGP key pair, you'll need to find someone who can verify it personally and attest as such in Sydney, Australia.
 
 
-## PGP Public Key
+## PGP Public Key (Github, effective from October 2019, V1.2.0)
+
+*User-ID*: Murray Grant (Github) <github@ligos.net>
+
+*Validity*: from 2019-10-16 until forever
+
+*Certificate type*: 3,072-bit RSA (secret key available)
+
+*Certificate usage*: Signing EMails and Files, Encrypting EMails and Files, Certifying other Certificates
+
+*Key-ID*: 15AE49CE
+
+*Fingerprint*: 13D7 2C26 A635 5365 8673 BE8D 8508 90F4 15AE 49CE
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+bgvuyrra1+FpxG+xcyHaOhbdgAM=
+=PXUe
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+
+## PGP Public Key (from BitBucket days, V1.1.2 and earlier)
 
 *User-ID*: Murray Grant (BitBucket Code Signing) <bitbucket@ligos.net>
 
-*Validity*: from 2017-05-08 21:36 until forever
+*Validity*: from 2017-05-08 until forever
 
 *Certificate type*: 2,048-bit RSA (secret key available)
 
@@ -38,7 +97,7 @@ If you want further evidence of my sole ownership of the PGP key pair, you'll ne
 
 *Key-ID*: 622EDAF0
 
-*Fingerprint*: 181278846ED12B2D4B8BD77393219E8E622EDAF0
+*Fingerprint*: 1812 7884 6ED1 2B2D 4B8B D773 9321 9E8E 622E DAF0
 
 
 ```

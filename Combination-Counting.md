@@ -113,6 +113,17 @@ I've included all the Random strengths here as a reference (based on the 0.12.0 
 ![Graph Of Short Long and Forever](img/Combination_Counting_Passphrase_length_ShortLongForever.png)
 
 
+## Mutators
+
+Mutators make slight changes to the final passphrase such as adding upper case letters or numbers.
+The use of mutators does increase the number of combinations (a little; probably less than you think), but **is not reflected** in any figures or graphs.
+
+The intention of mutators is to make a passphrase **pass complexity rules** that require upper, lower, numbers, etc.
+They are not there to **increase the strength** of your passphrase (although they might, it's entirely by accident).
+
+And I'd prefer to err on the side of caution and show slightly less combinations than there actually are.
+
+
 ## List of All Phrase Strengths
 
 For the security geeks out there, here's an exhaustive list of all phrase strength templates. 

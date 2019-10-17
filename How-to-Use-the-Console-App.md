@@ -92,7 +92,7 @@ Usage: PassphraseGenerator.exe [options]
 
   -q --quiet            Does not display any status messages (default: show)
   -h --help             Displays this message
-See https://bitbucket.org/ligos/readablepassphrasegenerator for more information
+See https://github.com/ligos/readablepassphrasegenerator for more information
 ```
 
 I'll illustrate most of these in a moment, but a few things I won't go into detail about:

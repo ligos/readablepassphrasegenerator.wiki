@@ -30,7 +30,7 @@ Thanks to Phil for some additional pointers here.
 ## How-to - Console App (.NET Core)
 
 * [Install .NET Core](https://www.microsoft.com/net/download/linux) for your Linux distribution
-* [Download the Console app](https://bitbucket.org/ligos/readablepassphrasegenerator/downloads/) marked `PassphraseGenerator Console NetCore <version>.zip` and unzip.
+* [Download the Console app](../releases) marked `PassphraseGenerator Console NetCore <version>.zip` and unzip.
 * Run with `dotnet PassphraseGenerator.dll`.
 
 
@@ -78,7 +78,7 @@ And if it looks like the one above, you can fix it by installing all of Mono lik
 sudo apt-get install mono-complete
 ```
 
-Of course, if you have a different error, [go file a bug report](https://bitbucket.org/ligos/readablepassphrasegenerator/issues?status=new&status=open).
+Of course, if you have a different error, [go file a bug report](../issues).
 
 I'm sure you don't actually need all of Mono to make the plugin work correctly. 
 But I can't untangle the long list of sub-packages which combine to make Mono (well, actually I just don't have the time), and I know installing everything works. 

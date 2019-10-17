@@ -167,6 +167,6 @@ The KeePass plugin uses KeePass's `CryptoRandomStream` instead.
 
 ## Further Details
 
-For all the gory details of how to use the API, look at the [Console app](https://bitbucket.org/ligos/readablepassphrasegenerator/src/0eacdb1be95180932eac132729f1ff3c44912493/trunk/Generator/Program.cs?at=default&fileviewer=file-view-default) or the [Test app](https://bitbucket.org/ligos/readablepassphrasegenerator/src/0eacdb1be95180932eac132729f1ff3c44912493/trunk/Test/Program.cs?at=default&fileviewer=file-view-default) (which counts words, combinations, does a couple of short benchmarks, dumps some statistics and more).
+For all the gory details of how to use the API, look at the [Console app](https://github.com/ligos/readablepassphrasegenerator/blob/master/trunk/Generator/Program.cs) or the [Test app](https://github.com/ligos/readablepassphrasegenerator/blob/master/trunk/Test/Program.cs) (which counts words, combinations, does a couple of short benchmarks, dumps some statistics and more).
 
 

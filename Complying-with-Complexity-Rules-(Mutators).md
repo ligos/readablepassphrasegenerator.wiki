@@ -48,3 +48,8 @@ But if you'd prefer the old behaviour, you can use a _custom mutator_ like so:
 * Numeric style: _EndOfWord_ - count `2`
 
 ![KeePass Configuration v0.13 Standard Mutators](img/Complying_with_Complexity_Rules_OldStandardMutators.png)
+
+## A Note about Combinations
+Mutators do not impact the [number of combinations](Combination-Counting) reported.
+
+Although mutators do (very slightly) increase the actual number of combinations / entropy of your passphrase, their intent is to comply with complexity rules.
