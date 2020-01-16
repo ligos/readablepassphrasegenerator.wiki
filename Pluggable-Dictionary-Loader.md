@@ -21,8 +21,7 @@ and how I provide a variety of custom overloads for different scenarios (eg: loa
 
 An example of how to reference the generator with a custom loader:
 
-```
-#!c#
+```c#
 // You could add extra arguments to your loader constructor if you want.
 var loader = new MyCustomLoader();    
 // How you get your dictionary source is, of course, totally up to you.
