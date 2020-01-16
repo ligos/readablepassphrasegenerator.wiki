@@ -8,8 +8,7 @@ Use the [NuGet package](https://www.nuget.org/packages/ReadablePassphrase) to in
 
 Once you have installed the nuget package, the simplest usage is:
 
-```
-#!c#
+```c#
 var generator = MurrayGrant.ReadablePassphrase.Generator.Create();    // Create the generator.
 var phrase = generator.Generate(PhraseStrength.Random);    // Generate a phrase.
 ```
