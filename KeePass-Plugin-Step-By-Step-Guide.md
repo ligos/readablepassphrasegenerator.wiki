@@ -8,6 +8,8 @@ If you are running Linux, please see [Running Under Linux](Running-Under-Linux)
 
 **1. Download the plugin.**
 
+![Download](img/KeePass_Plugin_Step_By_Step_Guide_Github.png)
+
 ![Download](img/KeePass_Plugin_Step_By_Step_Guide_Download_Page.png)
 
 **2. Save it in your KeePass program folder.**
