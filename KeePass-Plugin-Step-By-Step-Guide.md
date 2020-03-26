@@ -14,9 +14,11 @@ If you are running Linux, please see [Running Under Linux](Running-Under-Linux)
 
 **2. Save it in your KeePass program folder.**
 
-OR from KeePass version 2.34, in the **Plugins** folder
-
 ![Plugin in KeePass Folder](img/KeePass_Plugin_Step_By_Step_Guide_PluginInFolder.png)
+
+OR from KeePass version 2.34, in the **Plugins** folder. Note you do not need to remove the version number from the `.plgx` file.
+
+![Plugin in KeePass Plugin Folder](img/KeePass_Plugin_Step_By_Step_Guide_PluginInPluginFolder.png)
 
 **2a. Linux Only - Install The Entire Mono Framework**
 
