@@ -25,6 +25,9 @@ If you like the Readable Passphrase Generator you can donate to support developm
 
 
 ## Recent Changes
+* Version 1.2.1
+    * Fix possible IndexOutOfRangeException with combination of Numeric and Custom mutators ([GitHub issue 3](https://github.com/ligos/readablepassphrasegenerator/issues/3))
+    * Fix Numeric and Constant mutators not applied if Upper mutator is disabled ([GitHub issue 2](https://github.com/ligos/readablepassphrasegenerator/issues/2))
 * Version 1.2.0
     * Add constant mutator to improve chances of meeting password requirements.
 	* Fix issue with some custom phrase definitions ([BitBucket issue 15](https://bitbucket.org/ligos/readablepassphrasegenerator/issues/15/custom-phrase-description-unhanded-error))
