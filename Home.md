@@ -20,8 +20,8 @@ Or [Steven Zeck's Javascript port](https://saintly.zeck.net/readablepassphrase/)
 Use [Scoop](https://scoop.sh/) to install (from [scoop-extras](https://github.com/lukesampson/scoop-extras/blob/master/bucket/keepass-plugin-readable-passphrase.json)):
 
 ```
-scoop install keepass
-scoop install keepass-plugin-readable-passphrase
+PS> scoop install keepass
+PS> scoop install keepass-plugin-readable-passphrase
 ```
 
 ---
