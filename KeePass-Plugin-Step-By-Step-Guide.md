@@ -6,7 +6,7 @@ If you are running Linux, please see [Running Under Linux](Running-Under-Linux)
 
 ## Step By Step Guide
 
-**1. Download the plugin.**
+**1. Download the plugin** from [Releases](../../releases)
 
 ![Download](img/KeePass_Plugin_Step_By_Step_Guide_Github.png)
 
