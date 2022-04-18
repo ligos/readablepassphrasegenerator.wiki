@@ -123,6 +123,15 @@ They are not there to **increase the strength** of your passphrase (although the
 
 And I'd prefer to err on the side of caution and show slightly less combinations than there actually are.
 
+## Fake Words
+
+From version 1.3.0, a number of fake words are included in the dictionary (taken from [ThisWordDoesNotExist.com](https://www.thisworddoesnotexist.com)).
+You can exclude these fake words when building a passphrase using the configuration screen in the KeePass plugin, or the `--noFake` option with the console app.
+As the fake words are excluded, this reduces the size of the dictionary and the number of possible combinations.
+
+![image](https://user-images.githubusercontent.com/3079652/163799869-65fe450e-1552-4c35-92f1-371066258670.png)
+
+![image](https://user-images.githubusercontent.com/3079652/163799826-f8b71404-54b9-4e69-9d24-6dc1f8e083cf.png)
 
 ## List of All Phrase Strengths
 
