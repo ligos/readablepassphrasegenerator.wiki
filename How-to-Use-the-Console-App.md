@@ -1,21 +1,25 @@
 # How To Use The Console app
 
 The console app exposes most functionality of the generator. 
-This page outlines some Here are a few basic usages.
+This page outlines some basic usage.
 
-## Wait Up! Do I Want the .NET Core One?
+## Wait Up! Which One Should I Download?
 
-As of July 2018, there are two console apps: one for the main .NET Framework 4.5.2+ (named `PassphraseGenerator Console <version>.zip`) and the other for .NET Core 2.1+ (named `PassphraseGenerator Console NetCore <version>.zip`).
+As of June 2022, there are three console apps for different versions of .NET: 
+1. .NET Framework 4.5.2+ (named `PassphraseGenerator Console <version> Framework 4.5.2.zip`) 
+2. [.NET Core 3.1](https://dotnet.microsoft.com/en-us/download/dotnet/3.1) (named `PassphraseGenerator Console <version> NetCore 3.1.zip`).
+3. [.NET 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime) (named `PassphraseGenerator Console <version> Net 6.0.zip`).
 
-There is no functional difference between the two.
-Which one you choose depends on if you are using .NET Core or Mono or .NET on Windows.
+There is no functional difference between them.
+Which one you choose depends on the version of .NET you have available, and if you are on Windows or another platform.
 
-If you're using Mono or Windows, choose `PassphraseGenerator Console <version>.zip`.
+If you're using Mono or Windows, choose option 1.
 
-If you're using .NET Core, you need `PassphraseGenerator Console NetCore <version>.zip`.
+If you're using .NET Core 3.1 or .NET 6.0 (which run on Linux, Windows and MacOS), you should use options 2 or 3.
 
 And if you're using KeePass, download the `plgx` file!
 
+Note that I intend to maintain versions for the 2 most recent [LTS versions of .NET](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core). Older versions will remain available for download if you want to target older versions of .NET Core.
 
 ## Output
 
@@ -317,6 +321,6 @@ $ dotnet PassphraseGenerator.dll -c 1 -q
 the therapists were upstaging their kazoo
 ```
 
-.NET Core requires `PassphraseGenerator Console NetCore <version>.zip` and should invoke the **DLL**.
+.NET Core 3.1 / .NET 6.0 should invoke the **DLL**.
 
-Mono requires `PassphraseGenerator Console <version>.zip` and should invoke the **EXE**.
+Mono requires the .NET Framework 4.5.2 download and should invoke the **EXE**.
