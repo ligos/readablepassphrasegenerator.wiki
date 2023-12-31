@@ -1,6 +1,6 @@
 # Signatures and Hashes
 
-From version 1.0.0, all releases (ZIP, PLGX and NUPKG files) have hashes, PGP and [KeyBase](https://keybase.io) signatures to verify their authenticity.
+From version 1.0.0, all releases (ZIP, PLGX and NUPKG files) have hashes, [PGP](https://gnupg.org/) and [KeyBase](https://keybase.io) signatures to verify their authenticity.
 The PGP public keys are listed below.
 
 All versions (from 0.1 onwards) are signed with a [.NET Strong Name](https://msdn.microsoft.com/en-us/library/k5b5tt23.aspx), which can be used to verify the DDLs and EXEs (but not the ZIP and PLGX files). The public key is located in [Github](https://github.com/ligos/readablepassphrasegenerator/blob/master/trunk/ReadablePassphrase/MurrayGrant.public.snk), and below.
@@ -18,10 +18,11 @@ And in either of those cases any bad guy who posts a malicious ZIP or PLGX file 
 
 If you really want to verify your downloads, **use the PGP or KeyBase signatures**.
 
-I have mirrored the PGP public keys and all signatures on my [public keybase filesystem](https://keybase.pub/ligos/), and on my [GitHub profile](https://github.com/ligos).
+I have mirrored the PGP public keys and all signatures on [id.ligos.net](https://id.ligos.net/murray/ReadablePassphraseGenerator/), and on my [GitHub profile](https://github.com/ligos).
 As of version 1.1.1 (released 2018-04-21), the below PGP keys are part of my KeyBase public profile.
 My KeyBase profile is [https://keybase.io/ligos](https://keybase.io/ligos).
 (Note that the signing keys for PGP & KeyBase are different).
+(Note that KeyBase has discontinued their public filesystem; signatures are available on [id.ligos.net](https://id.ligos.net/murray/ReadablePassphraseGenerator/)).
 
 If you want further evidence of my sole ownership of the PGP key pair, you'll need to find someone who can verify it personally and attest as such in Sydney, Australia.
 
@@ -36,7 +37,7 @@ If you want further evidence of my sole ownership of the PGP key pair, you'll ne
 
 *Certificate usage*: Signing EMails and Files, Encrypting EMails and Files, Certifying other Certificates
 
-*Key-ID*: 15AE49CE
+*Key-ID*: 8508 90F4 15AE 49CE
 
 *Fingerprint*: 13D7 2C26 A635 5365 8673 BE8D 8508 90F4 15AE 49CE
 
@@ -95,7 +96,7 @@ bgvuyrra1+FpxG+xcyHaOhbdgAM=
 
 *Certificate usage*: Signing EMails and Files, Encrypting EMails and Files, Certifying other Certificates
 
-*Key-ID*: 622EDAF0
+*Key-ID*: 9321 9E8E 622E DAF0
 
 *Fingerprint*: 1812 7884 6ED1 2B2D 4B8B D773 9321 9E8E 622E DAF0
 
