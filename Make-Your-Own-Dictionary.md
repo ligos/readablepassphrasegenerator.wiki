@@ -31,13 +31,19 @@ The best way to understand the dictionary is to see it.
   <demonstrative singular="that" plural="those" />
   <personalPronoun singular="my" plural="our" />
   <personalPronoun singular="your" plural="your" />
+  <indefinitePronoun singular="one" plural="ones" personal="true"/>
   <preposition value="above"/>
   <preposition value="across from"/>
+  <numberRange start="1" end="9"/>
+  <conjunction value="and" separates="nounsandphrases"/>
+  <conjunction value="or" separates="nounsandphrases"/>
   <noun singular="waterway" plural="waterways"/>
   <noun plural="grog"/>
   <noun plural="pliers"/>
   <adjective value="downsized"/>
   <adverb value="ominously"/>
+  <interrogative singular="why does" plural="why do" />
+  <interrogative singular="how does" plural="how do" />
   <verb presentSingular="concocts" 
         pastSingular="concocted" 
         pastContinuousSingular="was concocting" 
@@ -63,3 +69,5 @@ Verbs should at least have present, past and future tenses (but the more forms t
 That's all there is to it! 
 
 Now you just need 5000 of them.
+
+Note: while nouns, verbs, adjectives and adverbs will make up the bulk of any dictionary, you will need to include all the other parts of speech. The generator assumes a few of each kind, and will fail with strange errors if there are none.
