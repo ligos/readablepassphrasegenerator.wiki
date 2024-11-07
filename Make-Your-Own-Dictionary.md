@@ -26,6 +26,7 @@ Each of these are stored in a separate file in the code base and joined back tog
 The best way to understand the dictionary is to see it.
 
 ``` xml
+<dictionary schemaVersion="6" language="aa-bb" name="MyNewDictionary">
   <article definite="the" indefinite="a" indefiniteBeforeVowel="an" />
   <demonstrative singular="this" plural="these" />
   <demonstrative singular="that" plural="those" />
@@ -58,6 +59,7 @@ The best way to understand the dictionary is to see it.
         continuousPlural="are concocting" 
         perfectPlural="have concocted" 
         subjunctivePlural="might concoct"/>
+</dictionary>
 ```
 
 As you can see, pronouns, demonstratives and nouns come in singular and plural forms. 
