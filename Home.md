@@ -31,6 +31,14 @@ If you like the Readable Passphrase Generator you can donate to support developm
 [![Donate $5](https://www.paypalobjects.com/en_AU/i/btn/btn_donate_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=7J8NPZ7MEN9N8)
 
 ## Recent Changes
+* Version 1.5.0
+	* 18,525 words in the default dictionary (20 more than 1.4.0).
+	* Implement `<Number>` in dictionary, allowing a dictionary with just the number one (issue #22). Dictionary schema is now version 7.
+	* Allow Uppercase Mutator to add at `StartOfPhrase`, `EndOfWord`, and `EndOfPhrase` (issue #18).
+	* Fix misleading label when enabling fake words (issue #20).
+	* Support .NET Framework 4.5.2, .NET 8.0, .NET 10.0.
+* Version 1.4.3
+	* Version bump for KeePass plugin, to get everything in sync.
 * Version 1.4.2
 	* Fix console app `--nongrammar` option throws exception ([issue 24](https://github.com/ligos/readablepassphrasegenerator/issues/24))
 	* NuGet and KeePass plugins updated for consistency.
